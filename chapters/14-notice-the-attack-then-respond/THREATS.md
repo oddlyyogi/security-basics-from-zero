@@ -17,8 +17,8 @@ Scope: Corkboard v0 on 127.0.0.1:5055, its database file and its log.
 | T | backups | a tampered backup is restored as if it were ours | fixed: RSA-PSS signature checked first |
 | S | office sync | a key swapped in the middle (man in the middle) | fixed: Ed25519-signed key shares |
 | S | admin tools | anyone who reaches the port can try to sign in | option: mutual TLS (client certificates) |
-| I | network (future) | recorded traffic decrypted later by a quantum computer | fixed: hybrid X25519MLKEM768 only |
-| I | session cookie | cookie readable by scripts or sent over HTTP | fixed: __Host-, Secure, HttpOnly, SameSite=Lax |
+| I | network (future) | recorded traffic decrypted later by a quantum computer | fixed: hybrid only |
+| I | session cookie | readable by scripts, sent over HTTP | fixed: __Host-, Secure, HttpOnly, SameSite=Lax |
 | S | phishing | a look-alike site collects passwords and codes | fixed for passkey users: origin-bound |
 | E | /api tokens | unsigned tokens accepted | fixed: HS256, aud, iss, exp |
 | I | /api/notes/<id> | other notes read by id | fixed: owner check |
