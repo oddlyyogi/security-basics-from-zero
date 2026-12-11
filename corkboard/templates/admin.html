@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block main %}
+<h1>Admin</h1>
+<table>
+{% for u in users %}
+<tr><td>{{ u.id }}</td><td>{{ u.name }}</td><td>{{ u.role }}</td></tr>
+{% endfor %}
+</table>
+{% endblock %}

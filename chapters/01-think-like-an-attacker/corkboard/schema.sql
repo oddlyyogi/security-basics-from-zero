@@ -1,0 +1,12 @@
+CREATE TABLE users (
+  id INTEGER PRIMARY KEY,
+  name TEXT UNIQUE NOT NULL,
+  password TEXT NOT NULL,
+  role TEXT NOT NULL DEFAULT 'member'
+);
+CREATE TABLE notes (
+  id INTEGER PRIMARY KEY,
+  owner INTEGER NOT NULL REFERENCES users(id),
+  body TEXT NOT NULL,
+  private INTEGER NOT NULL DEFAULT 0
+);
