@@ -5,11 +5,10 @@ on:
 jobs:
   tests:
     runs-on: ubuntu-latest
+    # Debian's python:3.14-slim links OpenSSL 3.5, which the post-quantum tests need (ML-KEM)
+    container: python:3.14-slim
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.14"
       - run: pip install -r requirements.txt
       - name: pytest in the root and in every chapter folder
         run: |
@@ -17,3 +16,4 @@ jobs:
             echo "== $d"
             (cd "$d" && python -m pytest -q -p no:cacheprovider)
           done
+        shell: bash

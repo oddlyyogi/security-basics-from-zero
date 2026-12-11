@@ -1,13 +1,15 @@
 import sqlite3
 import pytest
 from corkboard import app as cork
+from corkboard.passwords import hash_password
 
 @pytest.fixture
 def client(tmp_path, monkeypatch):
     conn = sqlite3.connect(tmp_path / "test.db")
     conn.executescript(open("corkboard/schema.sql").read())
-    q = "INSERT INTO users (name, password, role) VALUES (?, ?, ?)"
-    conn.executemany(q, [("ann", "pw1", "admin"), ("ben", "pw2", "member")])
+    q = "INSERT INTO users (name, password_hash, role) VALUES (?, ?, ?)"
+    conn.executemany(q, [("ann", hash_password("pw1"), "admin"),
+                         ("ben", hash_password("pw2"), "member")])
     conn.commit()
     monkeypatch.setattr(cork, "DB", str(tmp_path / "test.db"))
     return cork.app.test_client()

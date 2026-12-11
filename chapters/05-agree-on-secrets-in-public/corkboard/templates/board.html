@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block main %}
+<form method="post" action="/notes">
+  <textarea name="body" placeholder="Pin a note"></textarea>
+  <label><input type="checkbox" name="private"> Only me</label>
+  <button>Pin it</button>
+</form>
+{% for note in notes %}
+<article class="{{ 'private' if note.private }}">
+  <p>{{ note.body }}</p><small>{{ note.author }}</small>
+</article>
+{% endfor %}
+{% endblock %}

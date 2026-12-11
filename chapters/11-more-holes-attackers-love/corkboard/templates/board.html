@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block main %}
+<form method="post" action="/notes">
+  <input type="hidden" name="csrf" value="{{ csrf_token() }}">
+  <textarea name="body" placeholder="Pin a note"></textarea>
+  <label><input type="checkbox" name="private"> Only me</label>
+  <button>Pin it</button>
+</form>
+<form action="/search"><input name="q" placeholder="Search notes"></form>
+<p><button id="add-passkey">Add a passkey</button></p>
+<script src="/static/passkeys.js"></script>
+{% for note in notes %}
+<article class="{{ 'private' if note.private }}">
+  <p>{{ note.body }}</p><small>{{ note.author }}</small>
+  {% if note.owner == user.id %}
+  <form method="post" action="/notes/{{ note.id }}/delete">
+    <input type="hidden" name="csrf" value="{{ csrf_token() }}">
+    <button>Remove</button>
+  </form>
+  {% endif %}
+</article>
+{% endfor %}
+{% endblock %}

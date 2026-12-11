@@ -1,0 +1,11 @@
+<!doctype html>
+<title>Corkboard</title>
+<link rel="stylesheet" href="/static/style.css">
+<header>
+  <b>Corkboard</b>
+  {% if user %}<span>{{ user.name }}</span>
+  <a href="/logout">Log out</a>{% endif %}
+  {% if user and user.role == 'admin' %}
+  <a href="/admin">Admin</a>{% endif %}
+</header>
+<main>{% block main %}{% endblock %}</main>

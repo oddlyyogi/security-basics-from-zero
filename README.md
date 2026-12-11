@@ -16,19 +16,19 @@ The root of this repository is the newest version of Corkboard. Each chapter's f
 | # | Chapter | Folder |
 |---|---------|--------|
 | 1 | Think Like an Attacker | [chapters/01-think-like-an-attacker](chapters/01-think-like-an-attacker) |
-| 2 | Hashes, Salts and Passwords | coming soon |
-| 3 | Lock Data With Shared Keys | coming soon |
-| 4 | How RSA Really Works | coming soon |
-| 5 | Agree on Secrets in Public | coming soon |
-| 6 | What HTTPS Actually Checks | coming soon |
-| 7 | Will Quantum Break Encryption? | coming soon |
-| 8 | Prove Who You Are | coming soon |
-| 9 | Tokens, OAuth and Access | coming soon |
-| 10 | Break and Fix Injection | coming soon |
-| 11 | More Holes Attackers Love | coming soon |
-| 12 | Keep Secrets Out of Code | coming soon |
-| 13 | When AI Writes Your Code | coming soon |
-| 14 | Notice the Attack, Then Respond | coming soon |
+| 2 | Hashes, Salts and Passwords | [chapters/02-hashes-salts-and-passwords](chapters/02-hashes-salts-and-passwords) |
+| 3 | Lock Data With Shared Keys | [chapters/03-lock-data-with-shared-keys](chapters/03-lock-data-with-shared-keys) |
+| 4 | How RSA Really Works | [chapters/04-how-rsa-really-works](chapters/04-how-rsa-really-works) |
+| 5 | Agree on Secrets in Public | [chapters/05-agree-on-secrets-in-public](chapters/05-agree-on-secrets-in-public) |
+| 6 | What HTTPS Actually Checks | [chapters/06-what-https-actually-checks](chapters/06-what-https-actually-checks) |
+| 7 | Will Quantum Break Encryption? | [chapters/07-will-quantum-break-encryption](chapters/07-will-quantum-break-encryption) |
+| 8 | Prove Who You Are | [chapters/08-prove-who-you-are](chapters/08-prove-who-you-are) |
+| 9 | Tokens, OAuth and Access | [chapters/09-tokens-oauth-and-access](chapters/09-tokens-oauth-and-access) |
+| 10 | Break and Fix Injection | [chapters/10-break-and-fix-injection](chapters/10-break-and-fix-injection) |
+| 11 | More Holes Attackers Love | [chapters/11-more-holes-attackers-love](chapters/11-more-holes-attackers-love) |
+| 12 | Keep Secrets Out of Code | [chapters/12-keep-secrets-out-of-code](chapters/12-keep-secrets-out-of-code) |
+| 13 | When AI Writes Your Code | [chapters/13-when-ai-writes-your-code](chapters/13-when-ai-writes-your-code) |
+| 14 | Notice the Attack, Then Respond | [chapters/14-notice-the-attack-then-respond](chapters/14-notice-the-attack-then-respond) |
 
 ## Run it
 

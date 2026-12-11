@@ -1,0 +1,17 @@
+/* Corkboard look: colours and spacing only */
+body { margin: 0; font: 18px/1.5 system-ui, sans-serif; background: #b98a5a; color: #2a2118; }
+header { display: flex; gap: 18px; align-items: center; padding: 14px 28px; background: #3b2a1c; color: #fbeedd; }
+header b { font-size: 24px; margin-right: auto; }
+header a { color: #ffd88a; }
+main { padding: 28px; display: flex; flex-wrap: wrap; gap: 22px; align-items: flex-start; }
+h1 { width: 100%; margin: 0 0 8px; color: #fff8ec; }
+form { background: #fff8ec; padding: 18px; border-radius: 6px; display: flex; flex-direction: column; gap: 10px; width: 300px; box-shadow: 0 6px 14px rgba(0,0,0,.25); }
+input, textarea, button { font: inherit; padding: 8px 10px; border: 1px solid #c9b79f; border-radius: 4px; }
+textarea { height: 90px; }
+button { background: #c0392b; color: #fff; border: 0; cursor: pointer; }
+article { background: #fff59d; width: 230px; min-height: 120px; padding: 16px; box-shadow: 0 6px 14px rgba(0,0,0,.3); transform: rotate(-1.5deg); }
+article:nth-child(even) { background: #c8f7c5; transform: rotate(1.2deg); }
+article.private { background: #ffd1dc; }
+article small { color: #6b5a45; }
+.error { width: 100%; color: #fff; background: #c0392b; padding: 8px 12px; border-radius: 4px; }
+table { background: #fff8ec; border-collapse: collapse; } td { padding: 8px 16px; border-bottom: 1px solid #e3d5c0; }

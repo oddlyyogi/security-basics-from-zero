@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.db
+*.log
+*.cookies
+big.txt
+instance/
+pics/
+keys/*private*
+backups/
+pki/*.key
+pki/*.csr
+pki/*.srl
+pwned.txt
+*.pickle

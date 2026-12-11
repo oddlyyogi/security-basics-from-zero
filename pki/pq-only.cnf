@@ -1,0 +1,10 @@
+openssl_conf = corkboard_tls
+
+[corkboard_tls]
+ssl_conf = ssl_section
+
+[ssl_section]
+system_default = hybrid_only
+
+[hybrid_only]
+Groups = X25519MLKEM768

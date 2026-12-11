@@ -1,0 +1,3 @@
+#!/bin/sh
+# refuse a commit when the staged changes contain something like a secret
+exec gitleaks git --pre-commit --staged --redact --no-banner --verbose .

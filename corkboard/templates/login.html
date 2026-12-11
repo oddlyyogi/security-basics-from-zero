@@ -5,6 +5,9 @@
 <form method="post">
   <input name="name" placeholder="Name">
   <input name="password" type="password" placeholder="Password">
+  <input name="code" placeholder="6-digit code, if you use one">
   <button>Sign in</button>
 </form>
+<p><button id="passkey">Sign in with a passkey</button></p>
+<script src="/static/passkeys.js"></script>
 {% endblock %}
